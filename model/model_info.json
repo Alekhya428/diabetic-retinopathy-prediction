@@ -1,0 +1,13 @@
+{
+  "model_name": "Candidate V23",
+  "validation_accuracy_percent": 73.41,
+  "validation_macro_f1_percent": 57.5,
+  "held_out_test_accuracy_percent": 74.18,
+  "held_out_test_macro_f1_percent": 57.81,
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "number_of_classes": 5
+}

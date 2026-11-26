@@ -1,0 +1,22 @@
+{
+  "input_size": [
+    224,
+    224
+  ],
+  "num_classes": 5,
+  "class_names": [
+    "No DR",
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Proliferative DR"
+  ],
+  "preprocessing": "MobileNetV2 preprocess_input",
+  "model_architecture": "MobileNetV2 transfer learning",
+  "purpose": "Educational diabetic retinopathy screening project",
+  "medical_disclaimer": "Not for clinical diagnosis. Predictions must not replace assessment by a qualified eye-care professional.",
+  "image_size": [
+    224,
+    224
+  ]
+}

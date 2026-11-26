@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>About RetinaCare | See Clearly. Detect Early.</title>
+  <meta name="description" content="Learn about RetinaCare and its educational diabetic retinopathy screening workflow.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script src="site.js"></script><script>document.write(header('about'))</script>
+<main>
+  <section class="inner-hero">
+    <div class="container inner-hero-grid">
+      <div>
+        <span class="eyebrow">About the project</span>
+        <h1>Making retinal screening easier to understand.</h1>
+        <p>RetinaCare is an educational screening-support platform that explores how a retinal fundus image can be analysed by a trained deep-learning model.</p>
+        <a class="btn btn-primary" href="upload.html">Try an Analysis <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="inner-hero-photo">
+        <img src="assets/images/about-blue-eye.jpg" alt="Close-up of a blue eye representing vision and retinal health">
+        <div class="photo-caption"><span class="photo-caption-icon">◎</span><span><b>Understanding eye health matters</b><small>Explore retinal screening and early awareness</small></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section about-intro">
+    <div class="about-copy">
+      <span class="eyebrow">Why this matters</span>
+      <h2>Understanding diabetic retinopathy</h2>
+      <p>Diabetic retinopathy is an eye condition associated with diabetes. It affects the small blood vessels in the retina, the light-sensitive tissue at the back of the eye. Changes may develop over time and may not cause noticeable symptoms in the early stages.</p>
+      <p>Regular comprehensive eye examinations are important for people living with diabetes. RetinaCare is designed to help users explore retinal image analysis and understand the five categories used by its model.</p>
+      <div class="about-note"><b>Important:</b> A model prediction is not a medical diagnosis. Only a qualified eye-care professional can assess your eye health and recommend treatment.</div>
+    </div>
+    <aside class="about-fact-card">
+      <div class="fact-icon">✦</div>
+      <span class="eyebrow">The purpose of RetinaCare</span>
+      <h3>From a retinal image to an understandable result.</h3>
+      <p>The application presents a predicted category together with the model's probability scores, so the output is easier to review and discuss.</p>
+      <div class="fact-divider"></div>
+      <div class="fact-row"><span>Input</span><b>Retinal fundus image</b></div>
+      <div class="fact-row"><span>Output</span><b>Five-class model estimate</b></div>
+    </aside>
+  </section>
+
+  <section class="section process-section">
+    <div class="container">
+      <div class="section-head"><span class="eyebrow">A simple workflow</span><h2>How RetinaCare works</h2><p>Four clear steps take an image through the screening-support workflow.</p></div>
+      <div class="process-grid">
+        <article class="process-card"><span class="process-number">01</span><div class="process-icon">↑</div><h3>Upload an image</h3><p>Select a clear retinal fundus photograph in JPG, JPEG or PNG format.</p></article>
+        <article class="process-card"><span class="process-number">02</span><div class="process-icon">⌁</div><h3>Image preparation</h3><p>The application prepares the image in the format expected by the trained model.</p></article>
+        <article class="process-card"><span class="process-number">03</span><div class="process-icon">◉</div><h3>Model analysis</h3><p>The model estimates the likelihood of each of its five classification categories.</p></article>
+        <article class="process-card"><span class="process-number">04</span><div class="process-icon">✓</div><h3>Review responsibly</h3><p>Read the result as an educational estimate and discuss concerns with an eye-care professional.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section stages-section">
+    <div class="section-head"><span class="eyebrow">Five model categories</span><h2>Know the classification labels</h2><p>These are the five labels returned by the RetinaCare model. The cards below are an educational guide, not a clinical grading reference.</p></div>
+    <div class="stage-grid stage-grid-detailed">
+      <article class="stage-card"><div class="stage-illustration stage-no"></div><strong>No DR</strong><small>No diabetic retinopathy category</small></article>
+      <article class="stage-card"><div class="stage-illustration stage-mild"></div><strong>Mild</strong><small>Mild non-proliferative category</small></article>
+      <article class="stage-card"><div class="stage-illustration stage-moderate"></div><strong>Moderate</strong><small>Moderate non-proliferative category</small></article>
+      <article class="stage-card"><div class="stage-illustration stage-severe"></div><strong>Severe</strong><small>Severe non-proliferative category</small></article>
+      <article class="stage-card"><div class="stage-illustration stage-proliferative"></div><strong>Proliferative</strong><small>Proliferative category</small></article>
+    </div>
+    <p class="stage-footnote">The illustrations are abstract visual markers, not retinal photographs and not representations of disease severity.</p>
+  </section>
+</main>
+<footer class="footer"><div class="container footer-inner"><strong>RetinaCare · See Clearly. Detect Early.</strong><span>Educational screening support · Not a substitute for professional diagnosis</span></div></footer>
+</body></html>

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact | RetinaCare</title><meta name="description" content="Contact RetinaCare with questions or feedback about the application."><link rel="stylesheet" href="style.css"></head>
+<body>
+<script src="site.js"></script><script>document.write(header('contact'))</script>
+<main>
+  <section class="contact-hero"><div class="container contact-hero-inner"><div><span class="eyebrow">We welcome your feedback</span><h1>Let's make the experience clearer.</h1><p>Have a question about using RetinaCare or a suggestion about the application? Send a message using the form below.</p></div><div class="contact-hero-art"><img src="assets/images/retinacare-eye-logo.jpg" alt="RetinaCare digital eye logo"></div></div></section>
+  <section class="container contact-layout">
+    <div class="contact-info-column">
+      <article class="contact-info-card"><div class="contact-info-icon">✉</div><h3>Application questions</h3><p>Ask about account access, uploading an image or understanding the information shown on a results page.</p></article>
+      <article class="contact-info-card"><div class="contact-info-icon">✦</div><h3>Feedback and suggestions</h3><p>Share ideas that could make the RetinaCare experience more useful, clear and accessible.</p></article>
+      <div class="contact-medical-note"><b>Need medical advice?</b><p>RetinaCare cannot provide medical advice. For symptoms, diagnosis or treatment questions, contact an ophthalmologist or another qualified healthcare professional.</p></div>
+    </div>
+    <form class="content-card contact-form-card" id="contactForm">
+      <span class="eyebrow">Send us a message</span><h2>How can we help?</h2><p class="form-intro">Complete the fields below. Please do not include medical records or other sensitive health information.</p>
+      <label class="field"><span>Your name</span><input name="name" required autocomplete="name" placeholder="Enter your full name"></label>
+      <label class="field"><span>Email address</span><input name="email" type="email" required autocomplete="email" placeholder="you@example.com"></label>
+      <label class="field"><span>Subject</span><select name="subject" required><option value="" disabled selected>Select a topic</option><option>Using RetinaCare</option><option>Account or login help</option><option>Feedback or suggestion</option><option>Other question</option></select></label>
+      <label class="field"><span>Message</span><textarea name="message" rows="5" required placeholder="Write your message here..."></textarea></label>
+      <button class="btn btn-primary" type="submit">Submit Message <span aria-hidden="true">→</span></button>
+      <div id="contactMsg" class="form-message" role="status" aria-live="polite"></div>
+      <p class="contact-form-footnote">Demo form: this page currently displays a confirmation only. It does not send or store messages.</p>
+    </form>
+  </section>
+</main>
+<footer class="footer"><div class="container footer-inner"><strong>RetinaCare · See Clearly. Detect Early.</strong><span>Questions about the application? We welcome your feedback.</span></div></footer>
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(event) {
+  event.preventDefault();
+  document.getElementById('contactMsg').textContent = 'Thank you for your feedback. This demo form is not connected to a message service yet.';
+  this.reset();
+});
+</script>
+</body></html>

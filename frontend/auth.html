@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login / Register | DrishtiAI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="siteHeader" class="site-header"></header>
+
+<main class="container">
+    <section class="page-hero">
+        <span class="eyebrow">Welcome to DrishtiAI</span>
+        <h1>Your Vision, <span class="accent">Our Focus</span></h1>
+        <p>This page is ready for integration with a real authentication backend.</p>
+    </section>
+
+    <section class="form-card" style="margin-bottom:40px">
+        <div style="display:flex;gap:10px;margin-bottom:24px">
+            <button id="loginTab" class="btn btn-primary" type="button">Login</button>
+            <button id="registerTab" class="btn btn-outline" type="button">Register</button>
+        </div>
+
+        <form id="loginForm">
+            <h2>Welcome back</h2>
+            <div class="form-group">
+                <label for="loginEmail">Email Address</label>
+                <input id="loginEmail" type="email" required autocomplete="email" placeholder="you@example.com">
+            </div>
+            <div class="form-group">
+                <label for="loginPassword">Password</label>
+                <input id="loginPassword" type="password" required autocomplete="current-password" placeholder="Enter your password">
+            </div>
+            <button class="btn btn-primary" type="submit">Login</button>
+        </form>
+
+        <form id="registerForm" class="hidden">
+            <h2>Create an account</h2>
+            <div class="form-group">
+                <label for="registerName">Full Name</label>
+                <input id="registerName" required maxlength="80" autocomplete="name" placeholder="Your name">
+            </div>
+            <div class="form-group">
+                <label for="registerEmail">Email Address</label>
+                <input id="registerEmail" type="email" required autocomplete="email" placeholder="you@example.com">
+            </div>
+            <div class="form-group">
+                <label for="registerPassword">Password</label>
+                <input id="registerPassword" type="password" required minlength="8" autocomplete="new-password" placeholder="At least 8 characters">
+            </div>
+            <button class="btn btn-primary" type="submit">Create Account</button>
+        </form>
+
+        <p id="authMessage" role="status" aria-live="polite"></p>
+
+        <div class="disclaimer">
+            The forms are interface-only until connected to real backend authentication.
+            Do not enter a real password on this demo page.
+        </div>
+    </section>
+</main>
+
+<footer id="siteFooter" class="site-footer"></footer>
+<script src="site.js"></script>
+<script src="pages.js"></script>
+</body>
+</html>

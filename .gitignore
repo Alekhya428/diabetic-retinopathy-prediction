@@ -1,0 +1,19 @@
+
+# Environment and secrets
+.env
+**/.env
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Database
+*.db
+
+# Uploaded temporary files
+**/uploads/
+
+# System files
+.DS_Store

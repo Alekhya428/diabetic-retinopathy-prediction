@@ -1,0 +1,11 @@
+filename,label,class_name
+No_DR/5078caaf1f57.png,0,No_DR
+No_DR/7ee6de71c140.png,0,No_DR
+Mild/ec4649213ccf.png,1,Mild
+Mild/2a08ed6bbcbc.png,1,Mild
+Moderate/9a3c03a5ad0f.png,2,Moderate
+Moderate/314862758acf.png,2,Moderate
+Severe/d16398c971e9.png,3,Severe
+Severe/1c9521878baf.png,3,Severe
+Proliferative_DR/bdff5d8bddf8.png,4,Proliferative_DR
+Proliferative_DR/a76b69e443ce.png,4,Proliferative_DR
