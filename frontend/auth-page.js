@@ -1,4 +1,4 @@
-const AUTH='http://127.0.0.1:5000/api/auth';
+const AUTH='/api/auth';
 function msg(t,type=''){const el=document.getElementById('message');el.textContent=t;el.className='form-message '+type}
 async function post(path,data){const r=await fetch(AUTH+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});const d=await r.json();if(!r.ok||!d.success)throw new Error(d.message||d.error||'Request failed');return d}
 const lf=document.getElementById('loginForm');if(lf)lf.addEventListener('submit',async e=>{e.preventDefault();const b=lf.querySelector('button');b.disabled=true;try{const d=await post('/login',{email:document.getElementById('email').value.trim(),password:document.getElementById('password').value});sessionStorage.setItem('retinacareUser',JSON.stringify(d.user));location.href='dashboard.html'}catch(err){msg(err.message,'error')}finally{b.disabled=false}});

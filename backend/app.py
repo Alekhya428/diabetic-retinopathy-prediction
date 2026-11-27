@@ -9,7 +9,14 @@ from predict import predict_image
 from auth_routes import auth_bp, init_auth_db
 
 
-app = Flask(__name__)
+app = Flask(
+    __name__,
+    static_folder=os.path.join(
+        os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+        "frontend"
+    ),
+    static_url_path=""
+)
 load_dotenv(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env"))
 
 app.config["SECRET_KEY"] = os.getenv(
@@ -45,6 +52,10 @@ init_auth_db()
 
 # Register authentication endpoints.
 app.register_blueprint(auth_bp)
+# Serve the frontend homepage.
+@app.route("/", methods=["GET"])
+def home():
+    return app.send_static_file("index.html")
 
 
 @app.route("/api/health", methods=["GET"])

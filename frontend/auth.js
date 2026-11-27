@@ -1,5 +1,5 @@
 
-const API_BASE = "http://127.0.0.1:5000/api/auth";
+const API_BASE = "/api/auth";
 
 document.addEventListener("DOMContentLoaded", () => {
     const loginForm = document.getElementById("loginForm");

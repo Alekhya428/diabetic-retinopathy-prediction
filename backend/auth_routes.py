@@ -15,8 +15,10 @@ from werkzeug.security import generate_password_hash, check_password_hash
 auth_bp = Blueprint("auth", __name__, url_prefix="/api/auth")
 
 BACKEND_DIR = os.path.dirname(os.path.abspath(__file__))
-DATABASE_PATH = os.path.join(BACKEND_DIR, "users.db")
-
+DATABASE_PATH = os.getenv(
+    "DATABASE_PATH",
+    os.path.join(BACKEND_DIR, "users.db")
+)
 
 def get_db():
     connection = sqlite3.connect(DATABASE_PATH)
