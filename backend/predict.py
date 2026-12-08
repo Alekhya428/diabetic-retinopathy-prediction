@@ -5,7 +5,14 @@ import time
 import numpy as np
 from PIL import Image
 import tensorflow as tf
+# Render CPU configuration
+try:
+    tf.config.set_visible_devices([], "GPU")
+except RuntimeError:
+    pass
 
+tf.config.threading.set_intra_op_parallelism_threads(1)
+tf.config.threading.set_inter_op_parallelism_threads(1)
 
 BASE_DIR = os.path.dirname(
     os.path.dirname(os.path.abspath(__file__))
@@ -74,10 +81,14 @@ def predict_image(image_path):
 
     prediction_start = time.perf_counter()
 
-    probabilities = model.predict(
-        image_array,
-        verbose=0
-    )[0]
+    print("Starting model inference...", flush=True)
+
+    prediction_start = time.perf_counter()
+
+    probabilities = model(
+    image_array,
+    training=False
+    ).numpy()[0]
 
     prediction_time = time.perf_counter() - prediction_start
 
